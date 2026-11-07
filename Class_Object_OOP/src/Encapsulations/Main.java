@@ -67,21 +67,23 @@ public class Main {
 //		
 		
 //		Student
+//		
+//		Student s1 = new Student();
+//		s1.setrollNo(122);
+//		s1.setstdName("Dnyanu");
+//		s1.setage(23);
+//		s1.setcourse("Java");
+//		s1.setcollege("DYPATIL");
+//		s1.setmarks(89, 82,90, 68, 74);
+//		
+//		
+//		System.out.println("roll number : " +  s1.getrollNo());
+//		System.out.println("Student Name : " + s1.getstdName());
+//		System.out.println("Student age " + s1.getage());
+//		System.out.println("Student counrse : " + s1.getcourse());
+//		System.out.println("collge : " + s1.getcollege());
+//		
 		
-		Student s1 = new Student();
-		s1.setrollNo(122);
-		s1.setstdName("Dnyanu");
-		s1.setage(23);
-		s1.setcourse("Java");
-		s1.setcollege("DYPATIL");
-		s1.setmarks(89, 82,90, 68, 74);
-		
-		
-		System.out.println("roll number : " +  s1.getrollNo());
-		System.out.println("Student Name : " + s1.getstdName());
-		System.out.println("Student age " + s1.getage());
-		System.out.println("Student counrse : " + s1.getcourse());
-		System.out.println("collge : " + s1.getcollege());
 		
 		
 	}
