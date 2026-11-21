@@ -3,8 +3,7 @@ package Pattern;
 public class PracticesQuetions {
 	public static void main(String[] args) {
 //		
-////		EASY • Nested for loop
-////		1. Square Star Pattern
+		//// EASY • Nested for loop / 1. Square Star Pattern
 //		for(int i = 1; i<=5; i++) {
 //			for(int j = 1; j<= 5; j++) {
 //				
@@ -13,44 +12,205 @@ public class PracticesQuetions {
 //			}
 //			System.out.println();
 //		}
+
+//
+//
+		//// 2. Rectangle Star Pattern
+//	    * * * * * * *
+//		* * * * * * *
+//		* * * * * * *
+//		* * * * * * *
+//		int row = 4;
+//	    int cloumn = 5;
+//		for(int i = 1; i <=row; i++) {
+//			for(int j= 1;j<= cloumn; j++) {
+//		     System.out.print("* ");
+//				
+//			}
+//			System.out.println();
+//		}
+
+//
+//
+		//// 3. Right-Angled Triangle.
+//
+//* 
+//* * 
+//* * * 
+//* * * * 
+//* * * * * 
+//		for (int i = 1; i <= 5; i++) {
+//			for (int j = 1; j <= i; j++) {
+//				System.out.print("* ");
+//			}
+//			System.out.println();
+//		}
+
+//
+
+//
+		//// 4. Inverted Right-Angled Triangle
+//		
+//		* * * * * 
+//		* * * * 
+//		* * * 
+//		* * 
+//		* 
+//
+//		for(int i= 5; i>= 1; i--) {
+//			for(int j = 1; j <=i; j++) {
+//				System.out.print("* ");
+//			}
+//			System.out.println();
+//		}
+
+		//
+//
+		//// 5 . Left-Aligned Triangle
+//        *
+//      * *
+//    * * *
+//  * * * *
+//* * * * *
+
+//		for (int i = 1; i <= 5; i++) {
+//			for (int j = 1; j <= 5 - i; j++) {
+//				System.out.print("  ");
+//			}
+//
+//			for (int j = 1; j <= i; j++) {
+//				System.out.print("* ");
+//			}
+//
+//			System.out.println();
+//		}
+		///
+//
+////		6 . Inverted Left-Aligned Triangle
+//		* * * * * 
+//		  * * * * 
+//		    * * * 
+//		      * * 
+//		        * 
+//		
+//		for (int i = 5; i >= 1; i--) {
+//			for (int j = 1; j <= 5 - i; j++) {
+//				System.out.print("  ");
+//			}
+//
+//			for (int j = 1; j <= i; j++) {
+//				System.out.print("* ");
+//			}
+//
+//			System.out.println();
+//		}
+//
+//
 		
+////		7 . Pyramid Star Pattern
+//        *
+//      * * *
+//    * * * * *
+//  * * * * * * *
+//* * * * * * * * *
 		
+//		for(int i = 1; i<= 5; i++) {
+//			for(int j = 1; j<=5-i; j++) {
+//				System.out.print(" ");
+//			}
+//			for(int j = 1; j<= 2*i-1; j++) {
+//				System.out.print("* ");
+//				
+//			}
+//			System.out.println();
+//			
+//		}
 //
 //
-//		2. Rectangle Star Pattern
+////		8. Inverted Pyramid Star Pattern
+//		* * * * * * * * * 
+//		 * * * * * * * 
+//		  * * * * * 
+//		   * * * 
+//		    * 
+//
+//		for(int i = 5; i>= 1; i--) {
+//			for(int j = 1; j<=5-i; j++) {
+//				System.out.print(" ");
+//			}
+//			for(int j =1; j<=2*i-1; j++) {
+//				System.out.print("* ");
+//			}
+//			System.out.println();
+//		}
+//
+//
+////		9. Diamond Star Pattern
+//        *
+//      * * *
+//    * * * * *
+//  * * * * * * *
+//* * * * * * * * *
+//  * * * * * * *
+//    * * * * *
+//      * * *
+//        *
 		
+	
+//		for(int i = 1; i <= 5; i++)
+//		{
+//		    for(int j = 1; j <= 5-i; j++)
+//		    {
+//		        System.out.print("  ");
+//		    }
 //
+//		    for(int j = 1; j <= 2*i-1; j++)
+//		    {
+//		        System.out.print("* ");
+//		    }
 //
-//		3
-//		Right-Angled Triangle
+//		    System.out.println();
+//		}
 //
+//		for(int i = 4; i >= 1; i--)
+//		{
+//		    for(int j = 1; j <= 5-i; j++)
+//		    {
+//		        System.out.print("  ");
+//		    }
 //
-//		4
-//		Inverted Right-Angled Triangle
+//		    for(int j = 1; j <= 2*i-1; j++)
+//		    {
+//		        System.out.print("* ");
+//		    }
 //
+//		    System.out.println();
+//		}}
+////
 //
-//		5
-//		Left-Aligned Triangle
+////	10. Hollow Square Star Pattern
+//* * * * *
+//*       *
+//*       *
+//*       *
+//* * * * *
+//		for(int i = 1; i <= 5; i++)
+//		{
+//		    for(int j = 1; j <= 5; j++)
+//		    {
+//		        if(i == 1 || i == 5 || j == 1 || j == 5)
+//		        {
+//		            System.out.print("* ");
+//		        }
+//		        else
+//		        {
+//		            System.out.print("  ");
+//		        }
+//		    }
 //
-//
-//		6
-//		Inverted Left-Aligned Triangle
-//
-//
-//		7
-//		Pyramid Star Pattern
-//
-//
-//		8
-//		Inverted Pyramid Star Pattern
-//
-//
-//		9
-//		Diamond Star Pattern
-//
-//
-//		10
-//		Hollow Square Star Pattern
+//		    System.out.println();
+//		}
+
 //
 //
 //
@@ -183,6 +343,8 @@ public class PracticesQuetions {
 //
 //		50 .Print butterfly number pattern
 	}
-	
-
 }
+
+
+
+
