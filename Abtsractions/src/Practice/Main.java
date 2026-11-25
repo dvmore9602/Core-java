@@ -50,14 +50,34 @@ public class Main {
 //		Employe m = new Manager();
 //		m.work();
 		
-//		7). PAyment
+////		7). PAyment
+//		
+//		Payment u  = new UPI();
+//		u.pay();
+//		Payment c = new CrediteCard();
+//		c.pay();
+//		Payment d = new DebitCard();
+//		d.pay();
 		
-		Payment u  = new UPI();
-		u.pay();
-		Payment c = new CrediteCard();
-		c.pay();
-		Payment d = new DebitCard();
-		d.pay();
+////		8). Drawables
+//		
+//		Drawable c  = new Circle();
+//		c.draw();
+//		Drawable r = new Rectangle();
+//		r.draw();
+		
+		
+//		9).Bank
+		
+		Bank s = new SBI();
+		System.out.println("SBI interset : " + s.getInterestRate() + " %");
+		
+		Bank h = new HDFC();
+		System.out.println("HDFC Interest : " + h.getInterestRate()+ "%"); 
+		
+		Bank i = new ICICI();
+		System.out.println("ICICI interest :" + i.getInterestRate()+ "%");
+		
 	}
 	
 
